@@ -1,0 +1,15 @@
+{
+    "scenario": "normal",
+    "TP": 4000,
+    "FP": 0,
+    "FN": 0,
+    "tp_rate": 1.0,
+    "fp_rate": 0.0,
+    "fn_rate": 0.0,
+    "mean_error_m": 0.6296730623955793,
+    "mean_error_cm": 62.96730623955793,
+    "frame": 266,
+    "timestamp": 13.3,
+    "insight": "\u2705 Fusion Performance Stable\n\n        Metrics:\n        - FP: 0.0% | FN: 0.0%\n\n        Observation:\n        - Strong alignment with lidar ground truth\n\n        Status:\n        - System performing within acceptable limits",
+    "confidence_score": 100.0
+}

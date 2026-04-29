@@ -1,0 +1,15 @@
+{
+    "scenario": "false_positive",
+    "TP": 3999,
+    "FP": 401,
+    "FN": 1,
+    "tp_rate": 0.9086571233810498,
+    "fp_rate": 0.09111565553283345,
+    "fn_rate": 0.00022722108611679165,
+    "mean_error_m": 0.6206642484313525,
+    "mean_error_cm": 62.06642484313525,
+    "frame": 388,
+    "timestamp": 19.400000000000002,
+    "insight": "\u26a0\ufe0f High False Positives Detected (9.1%)\n        \n        Impact:\n        - Ghost / non-existent objects detected\n        \n        Likely Causes:\n        - Radar reflections / multipath\n        - Loose association gating\n        \n        Recommended Actions:\n        - Tune association thresholds\n        - Filter static clutter\n        - Validate radar calibration",
+    "confidence_score": 90.9
+}

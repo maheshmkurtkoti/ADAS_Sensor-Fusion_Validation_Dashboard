@@ -1,0 +1,15 @@
+{
+    "scenario": "time_delay",
+    "TP": 2692,
+    "FP": 1308,
+    "FN": 1308,
+    "tp_rate": 0.5071590052750565,
+    "fp_rate": 0.24642049736247174,
+    "fn_rate": 0.24642049736247174,
+    "mean_error_m": 1.1784332592383042,
+    "mean_error_cm": 117.84332592383042,
+    "frame": 168,
+    "timestamp": 8.4,
+    "insight": "\ud83d\udea8 Critical: Time Synchronization Issue Detected\n\n        Impact:\n        - FP: 24.6% | FN: 24.6%\n        - Severe mismatch between fusion and ground truth\n        \n        Likely Cause:\n        - Sensor timestamp misalignment (~50ms cycle)\n        \n        Recommended Actions:\n        - Verify sensor sync pipeline\n        - Check buffer alignment\n        - Validate time compensation logic",
+    "confidence_score": 50.7
+}

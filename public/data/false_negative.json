@@ -1,0 +1,15 @@
+{
+    "scenario": "false_negative",
+    "TP": 3599,
+    "FP": 1,
+    "FN": 401,
+    "tp_rate": 0.8995251187203199,
+    "fp_rate": 0.00024993751562109475,
+    "fn_rate": 0.10022494376405898,
+    "mean_error_m": 0.6329379183231705,
+    "mean_error_cm": 63.29379183231705,
+    "frame": 124,
+    "timestamp": 6.2,
+    "insight": "\u26a0\ufe0f High False Negatives Detected (10.0%)\n\n        Impact:\n        - Missed real-world objects\n    \n        Likely Causes:\n        - Occlusion\n        - Camera detection drop\n    \n        Recommended Actions:\n        - Improve detection confidence thresholds\n        - Review camera model performance\n        - Validate fusion logic",
+    "confidence_score": 90.0
+}
